@@ -310,6 +310,7 @@
             format.type = [ "nixfmt" ];
           };
           terraform.enable = true;
+          tsx.enable = true;
           typescript.enable = true;
           yaml.enable = true;
         };
