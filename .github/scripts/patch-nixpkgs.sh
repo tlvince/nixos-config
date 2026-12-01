@@ -10,15 +10,13 @@ picks=(
   # See: https://github.com/NixOS/nixpkgs/pull/513841
   # labels: host:framework, module:fastflowlm
   # 1/4 maintainers: add JohnMolotov
-  https://github.com/NixOS/nixpkgs/commit/e27050233a545e249ed3764a1e3f2c9c446bc361
+  https://github.com/NixOS/nixpkgs/commit/da9afb0baf3d5b16958ecd39593a3536d89ff15f
   # 2/4 tokenizers-cpp: init at 0.1.1
-  https://github.com/NixOS/nixpkgs/commit/333823505b6d120017270af3570c2ac1d3e49eea
+  https://github.com/NixOS/nixpkgs/commit/4658b045bbef546468ffa04ccfa0099db9379448
   # 3/4 xrt: init at 2.21.75
-  https://github.com/NixOS/nixpkgs/commit/39ccb34eb16936defa4f48fca0be6966fdcc250b
+  https://github.com/NixOS/nixpkgs/commit/cb6e3ef15ef9b2b1144ac89740f9d3e51c84555e
   # 4/4 fastflowlm: init at 1.0.11
-  https://github.com/NixOS/nixpkgs/commit/89a920f939be301dcdc7f548d0cd06e994fd7ff6
-  # fixups
-  https://github.com/tlvince/nixpkgs/commit/81667973074333ff7f64347272f39c4c75b60209
+  https://github.com/NixOS/nixpkgs/commit/49c891728a3a9b5d8aee473d24aa369be9553c77
 )
 
 pipx run --spec ghcherry==1.6.0 ghcherry -- \
