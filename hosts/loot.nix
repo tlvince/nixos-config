@@ -77,6 +77,9 @@
       allowedUDPPorts = [
         51820 # WireGuard
       ];
+      interfaces.wg0.allowedTCPPorts = [
+        22 # SSH
+      ];
       filterForward = true;
       logRefusedConnections = false;
     };
@@ -147,7 +150,7 @@
         type = "ed25519";
       }
     ];
-    openFirewall = true;
+    openFirewall = false;
     settings = {
       AllowUsers = [
         "tlv"
