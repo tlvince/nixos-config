@@ -49,8 +49,9 @@ in
         (add-pkg-deps (
           with pkgs;
           [
-            fd
-            ripgrep
+            fd # find tool
+            gnused
+            ripgrep # grep tool
             which
             wl-clipboard
           ]
