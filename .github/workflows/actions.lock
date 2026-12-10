@@ -7,7 +7,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
         - 'actions/github-script@v9.0.0'
-        - 'cachix/cachix-action@v17'
+        - 'cachix/cachix-action@v18'
         - 'cachix/install-nix-action@v32.1.0'
     '.github/workflows/format.yml':
         - 'actions/checkout@v7.0.1'
@@ -44,9 +44,9 @@ dependencies:
         commit: 'sha1-37bb7b56e58569ef273b60678048030a7f0c261a'
         owner_id: 11612438
         repo_id: 245648654
-    'cachix/cachix-action@v17':
-        ref: 'v17'
-        commit: 'sha1-38b082610b782e7e93e209c35fd730d399dee866'
+    'cachix/cachix-action@v18':
+        ref: 'v18'
+        commit: 'sha1-982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d'
         owner_id: 36824654
         repo_id: 211717886
     'cachix/install-nix-action@v32.1.0':
