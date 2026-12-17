@@ -238,11 +238,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797431808,
-        "narHash": "sha256-dxAhwg115GEOsRuMlqga7+VM/UG9NgChuGqUFHzdaB4=",
+        "lastModified": 1796297931,
+        "narHash": "sha256-TdU7oeE1xyqPmKlWFXvQL62UtT4uEWKaTMJPhve74MI=",
         "owner": "tlvince",
         "repo": "nixpkgs",
-        "rev": "0d03835a09405404ff6143ab8315b45e86c07721",
+        "rev": "5f7510748027ec02c052c0a1adb51dabcd8f9498",
         "type": "github"
       },
       "original": {

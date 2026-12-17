@@ -316,10 +316,6 @@
       };
     };
   };
-  services.clearvideo = {
-    enable = true;
-    user = "tlv";
-  };
   systemd.services = {
     "btrfs-scrub@" = {
       unitConfig.ConditionACPower = true;
