@@ -31,7 +31,6 @@
     ../modules/samba.nix
     ../modules/shairport-sync.nix
     ../modules/smartd.nix
-    ../modules/soloist.nix
     ../modules/tmux.nix
     ../modules/webdav.nix
     ../modules/zigbee2mqtt.nix
