@@ -18,6 +18,7 @@ picks=(
   # 4/4 fastflowlm: init at 1.0.14
   https://github.com/NixOS/nixpkgs/commit/6186a901e820a072454a9dd76958dcc248ab78f0
   # TODO: Drop pytest-check patch
+  # Issue URL: https://github.com/tlvince/nixos-config/issues/571
   # labels: host:nea
   https://github.com/NixOS/nixpkgs/pull/603382
 )
