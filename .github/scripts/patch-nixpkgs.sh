@@ -17,6 +17,9 @@ picks=(
   https://github.com/NixOS/nixpkgs/commit/13bea4084a5852acde4daf5a73bdcfd8f9670abd
   # 4/4 fastflowlm: init at 1.0.14
   https://github.com/NixOS/nixpkgs/commit/6186a901e820a072454a9dd76958dcc248ab78f0
+  # TODO: Drop pytest-check patch
+  # labels: host:nea
+  https://github.com/NixOS/nixpkgs/pull/603382
 )
 
 pipx run --spec ghcherry==1.6.0 ghcherry -- \
