@@ -51,6 +51,7 @@ in
           [
             fd # find tool
             gnused
+            nix
             ripgrep # grep tool
             which
             wl-clipboard
