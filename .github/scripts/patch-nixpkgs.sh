@@ -21,6 +21,8 @@ picks=(
   # See: https://github.com/NixOS/nixpkgs/issues/607229
   # See: https://github.com/NixOS/nixpkgs/pull/607275
   https://github.com/NixOS/nixpkgs/pull/607275
+  # TODO: drop minuspod patch
+  https://github.com/NixOS/nixpkgs/pull/607562
 )
 
 pipx run --spec ghcherry==1.6.0 ghcherry -- \
