@@ -14,7 +14,7 @@ workflows:
         - 'cachix/install-nix-action@v32.1.1'
     '.github/workflows/todos.yml':
         - 'actions/checkout@v7.0.1'
-        - 'alstr/todo-to-issue-action@v5.1.15'
+        - 'alstr/todo-to-issue-action@v5.1.16'
     '.github/workflows/update-flake.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
@@ -39,9 +39,9 @@ dependencies:
         commit: 'sha1-3a2844b7e9c422d3c10d287c895573f7108da1b3'
         owner_id: 44036562
         repo_id: 205262760
-    'alstr/todo-to-issue-action@v5.1.15':
-        ref: 'v5.1.15'
-        commit: 'sha1-37bb7b56e58569ef273b60678048030a7f0c261a'
+    'alstr/todo-to-issue-action@v5.1.16':
+        ref: 'v5.1.16'
+        commit: 'sha1-b099e8a0fad177c640ba0dddff790b21e18e1fbe'
         owner_id: 11612438
         repo_id: 245648654
     'cachix/cachix-action@v18':
