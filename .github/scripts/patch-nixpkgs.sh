@@ -18,10 +18,12 @@ picks=(
   # 4/4 fastflowlm: init at 1.0.14
   https://github.com/NixOS/nixpkgs/commit/6186a901e820a072454a9dd76958dcc248ab78f0
   # TODO: drop python3 docs patch
+  # Issue URL: https://github.com/tlvince/nixos-config/issues/576
   # See: https://github.com/NixOS/nixpkgs/issues/607229
   # See: https://github.com/NixOS/nixpkgs/pull/607275
   https://github.com/NixOS/nixpkgs/pull/607275
   # TODO: drop minuspod patch
+  # Issue URL: https://github.com/tlvince/nixos-config/issues/575
   https://github.com/NixOS/nixpkgs/pull/607562
 )
 
