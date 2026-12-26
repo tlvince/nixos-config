@@ -89,6 +89,7 @@
         51820 # WireGuard
       ];
       interfaces.wg0.allowedTCPPorts = [
+        22 # SSH
         443 # nginx
       ];
       interfaces.wg0.allowedUDPPorts = [
@@ -185,7 +186,7 @@
         type = "ed25519";
       }
     ];
-    openFirewall = true;
+    openFirewall = false;
     settings = {
       AllowUsers = [
         "tlv"
