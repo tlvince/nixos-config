@@ -219,10 +219,6 @@
   networking = {
     firewall = {
       enable = true;
-      allowedTCPPorts = [
-        # Expo
-        8081
-      ];
       # https://wiki.nixos.org/wiki/WireGuard#Setting_up_WireGuard_with_NetworkManager
       extraCommands = ''
         iptables -t mangle -I nixos-fw-rpfilter -p udp -m udp --sport 51820 -j RETURN
