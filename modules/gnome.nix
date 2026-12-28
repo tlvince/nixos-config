@@ -128,11 +128,11 @@
       };
       home.file = {
         "${config.xdg.dataHome}/backgrounds/01-cherry-blossom-bokeh.webp".source = pkgs.fetchurl {
-          url = "https://raw.githubusercontent.com/omacom/omarchy/refs/heads/quattro/themes/lupine/backgrounds/01-cherry-blossom-bokeh.webp";
-          hash = "sha256-ma1KvyaF+rWqsx686gmYjKH2icgLHi8cUPbj1ufJKWo=";
+          url = "https://raw.githubusercontent.com/omacom/omarchy-themes-backgrounds/master/lupine/01-cherry-blossom-bokeh.webp";
+          hash = "sha256-9muXhHqam4pz0criWrRjg2EbrPZkVjPKY7qaZf4HjyI=";
         };
         "${config.xdg.dataHome}/backgrounds/4-new-horizons.jpg".source = pkgs.fetchurl {
-          url = "https://raw.githubusercontent.com/omacom/omarchy/refs/heads/quattro/themes/last-horizon/backgrounds/4-new-horizons.jpg";
+          url = "https://raw.githubusercontent.com/omacom/omarchy/b2fb2384536593440161bd415449fe1be15afa7b/themes/last-horizon/backgrounds/4-new-horizons.jpg";
           hash = "sha256-axPshC42F9fJwRNhJmT1a4/+xft20GE7schJFPEv618=";
         };
       };
