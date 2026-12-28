@@ -5,6 +5,27 @@
 }:
 let
   jail = jail-nix.lib.init pkgs;
+  piBase = with jail.combinators; [
+    network
+    no-new-session # Allow SIGWINCH for terminal resizing, TIOCSTI disabled
+    wayland # Clipboard
+    (try-readwrite (noescape "~/.config/pi"))
+    (set-env "PI_CODING_AGENT_DIR" "/home/tlv/.config/pi")
+    (set-env "PI_OFFLINE" "1")
+    (set-env "PI_SKIP_VERSION_CHECK" "1")
+    (set-env "PI_TELEMETRY" "0")
+    (add-pkg-deps (
+      with pkgs;
+      [
+        fd # find tool
+        gnused
+        nix
+        ripgrep # grep tool
+        which
+        wl-clipboard
+      ]
+    ))
+  ];
 in
 {
   environment.systemPackages = [
@@ -35,29 +56,20 @@ in
         ))
       ]
     ))
-    (jail "pi" pkgs.pi-coding-agent (
+    (jail "pi" pkgs.pi-coding-agent (with jail.combinators; [ mount-cwd ] ++ piBase))
+    (jail "ep" pkgs.pi-coding-agent (
       with jail.combinators;
-      [
+      piBase
+      ++ [
+        (tmpfs (noescape "~/.config/pi/sessions"))
+        (add-runtime ''
+          EP_TMP_DIR=$(mktemp -d /tmp/ep.XXXXXX)
+          cd "$EP_TMP_DIR"
+        '')
         mount-cwd
-        network
-        no-new-session # Allow SIGWINCH for terminal resizing, TIOCSTI disabled
-        wayland # Clipboard
-        (try-readwrite (noescape "~/.config/pi"))
-        (set-env "PI_CODING_AGENT_DIR" "/home/tlv/.config/pi")
-        (set-env "PI_OFFLINE" "1")
-        (set-env "PI_SKIP_VERSION_CHECK" "1")
-        (set-env "PI_TELEMETRY" "0")
-        (add-pkg-deps (
-          with pkgs;
-          [
-            fd # find tool
-            gnused
-            nix
-            ripgrep # grep tool
-            which
-            wl-clipboard
-          ]
-        ))
+        (add-cleanup ''
+          rm -rf "''${EP_TMP_DIR:?}"
+        '')
       ]
     ))
   ];
