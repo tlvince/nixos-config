@@ -13,9 +13,17 @@ let
     # DNS-rebinding fence and the Settings mirror uses 'host' persistence
     # instead of 'memory' (see packages/client/connection/src/loopback-hostname.ts
     # and packages/client/ui-settings/src/client/index.ts: connection.isLoopback).
+    # Also relax the PWA session cookie to SameSite=Lax: an installed PWA cold
+    # start is a top-level navigation with no same-site initiator, so a Strict
+    # cookie is withheld and the relaunch lands unauthenticated (see
+    # packages/client/remote-connection/src/remote-auth.ts). The profile's
+    # pwa-fix plugin used to do this rewrite while it owned "/", but upstream
+    # remote-connection now registers that exact route itself.
     postPatch = (old.postPatch or "") + ''
       substituteInPlace packages/client/connection/src/loopback-hostname.ts \
         --replace-fail "if (hostname === 'localhost' || hostname === '[::1]') return true" "if (hostname === 'localhost' || hostname === '[::1]' || hostname === 'dsh.filo.uk') return true"
+      substituteInPlace packages/client/remote-connection/src/remote-auth.ts \
+        --replace-fail "HttpOnly; SameSite=Strict" "HttpOnly; SameSite=Lax"
     '';
   });
 in
