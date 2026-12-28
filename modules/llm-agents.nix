@@ -18,6 +18,7 @@ let
       with pkgs;
       [
         fd # find tool
+        gitMinimal
         gnused
         nix
         ripgrep # grep tool
