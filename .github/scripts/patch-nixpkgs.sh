@@ -17,9 +17,6 @@ picks=(
   https://github.com/NixOS/nixpkgs/commit/13bea4084a5852acde4daf5a73bdcfd8f9670abd
   # 4/4 fastflowlm: init at 1.0.14
   https://github.com/NixOS/nixpkgs/commit/6186a901e820a072454a9dd76958dcc248ab78f0
-  # TODO: drop minuspod patch
-  # Issue URL: https://github.com/tlvince/nixos-config/issues/575
-  https://github.com/NixOS/nixpkgs/pull/607562
 )
 
 pipx run --spec ghcherry==1.6.0 ghcherry -- \
